@@ -11,11 +11,18 @@ importers:
       cleye:
         specifier: ^2.6.0
         version: 2.6.0
+      node-test-bootstrap:
+        specifier: ^1.2.1
+        version: 1.2.1
 
 packages:
 
   cleye@2.6.0:
     resolution: {integrity: sha512-u0SQCsega/ox+2GSuUlG6wvA9c2FtH8sPmv9G9Q3JRTs7FK6+LtaziRAQgx7lrJ1J7bOd3palhwgZKMg8R6JbQ==}
+
+  node-test-bootstrap@1.2.1:
+    resolution: {integrity: sha512-kI/7CvrgzUqzE4K/ynzPm+pyZVlcowu0aGvDba+y2ngLXtb2wC0Vwkbb2xZ01hXUQfnfhjWkU86YrmHiArPvgg==}
+    engines: {node: '>=22.20.0'}
 
   terminal-columns@2.0.0:
     resolution: {integrity: sha512-6IByuUjyNZJXUtwDNm+OIe62zgwwaRbH+WMNTcx05O2G5V9WhvluAAHJY8OvUdwmzMPpqAD/7EUpGdI6ae1aiQ==}
@@ -29,6 +36,8 @@ snapshots:
     dependencies:
       terminal-columns: 2.0.0
       type-flag: 4.5.0
+
+  node-test-bootstrap@1.2.1: {}
 
   terminal-columns@2.0.0: {}
 
