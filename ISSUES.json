@@ -2,7 +2,7 @@
   "i": "ISSUES",
   "o": "try-cleye-cli-building-tool",
   "#2b04e01e rename": { "0": "@:DONE Rename from try-cleye to try-cleye-cli-building-tool" },
-  "#296f2cbc template": { "0": "@:TODO Apply #template-gh",
+  "#296f2cbc template": { "0": "@:RUNS Apply #template-gh",
     "afterwards": { "0": "Stupidly enough only in retrospect" }
   }
 }
