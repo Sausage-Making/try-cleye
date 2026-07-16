@@ -17,5 +17,10 @@ const argv = cli({
         saveDev: Boolean
       }
     })
-  ]
+  ],
+  flags: {
+    adam: Boolean,
+    eve: Boolean
+  }
+
 })
